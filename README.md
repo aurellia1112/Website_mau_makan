@@ -1,26 +1,87 @@
-# 🍽️ Website Mau Makan
+# 🍽️ Mau Makan – Website Pemesanan Makanan
 
-Aplikasi web interaktif untuk membantu pengguna menentukan atau memilih tempat makan dan menu makanan secara praktis dan menyenangkan.
-
----
-
-## 🚀 Fitur Utama
-
-- **Rekomendasi Makanan/Restoran**: Pilihan tempat makan atau menu berdasarkan kriteria tertentu.
-- **Tampilan Interaktif & Responsif**: Nyaman diakses baik melalui *desktop* maupun perangkat *mobile*.
-- **Antarmuka Pengguna (UI) Simple**: Desain bersih dan mudah digunakan.
+> **Mau Makan** adalah aplikasi berbasis web yang membantu pengguna memilih menu makanan dan melakukan pemesanan secara praktis dan mudah.
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## ✨ Features
 
-- **Frontend**: HTML5, CSS3, JavaScript
-- **Version Control**: Git & GitHub
+### 🍔 Food Ordering
+- Melihat pilihan menu makanan.
+- Memilih makanan yang diinginkan.
+- Melakukan pemesanan makanan.
+
+### 💻 User Interface
+- Tampilan sederhana dan mudah digunakan.
+- Desain responsif.
+- Navigasi yang mudah dipahami.
 
 ---
 
-## 💻 Cara Menjalankan Project Secara Lokal
+## 🔄 Application Flow
 
-1. **Clone repositori ini**:
-   ```bash
-   git clone [https://github.com/aurellia1112/Website_mau_makan.git](https://github.com/aurellia1112/Website_mau_makan.git)
+```text
+Home
+  ↓
+View Food Menu
+  ↓
+Select Food
+  ↓
+Place Order
+  ↓
+Order Completed
+```
+
+---
+
+## 🛠️ Technologies
+
+| Technology | Usage |
+|---|---|
+| PHP | Backend Programming |
+| Laravel | Web Application Framework |
+| HTML | Website Structure |
+| CSS | Website Styling |
+| JavaScript | Website Interaction |
+| Blade | Laravel Templating |
+| MySQL / Database | Data Management |
+
+---
+
+## 🎯 Project Goals
+
+Project ini dibuat untuk menerapkan konsep:
+- Web Application Development
+- CRUD Operations
+- Database Management
+- Backend Development
+- Frontend Development
+- User Interface Design
+
+---
+
+## 📸 Application Preview
+
+Beberapa halaman aplikasi:
+- Home Page
+- Food Menu
+- Food Selection
+- Order Page
+
+---
+
+## 📚 Purpose
+
+Project ini dikembangkan sebagai bagian dari pembelajaran dan penerapan konsep pengembangan aplikasi web.
+
+---
+
+## 🔗 Repository
+
+[Website Mau Makan – GitHub](https://github.com/aurellia1112/Website_mau_makan)
+
+---
+
+## 📄 License
+
+This project was created for educational purposes.
